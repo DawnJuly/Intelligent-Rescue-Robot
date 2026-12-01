@@ -1,0 +1,16 @@
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# ---- 训练产物（体积大、可复现）----
+runs/
+datasets/
+venv/
+*.pt
+*.onnx
+*.engine
+*.onnx.data
